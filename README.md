@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="Golem logo" width="160" />
+<img src="assets/logo.svg" alt="Golem-Grimoire logo" width="160" />
 
-# Golem
+# Golem-Grimoire
 
 **Raise a server from an old laptop.**
 
 Turn any old laptop or PC into a remote home server with Ubuntu, Tailscale, Coolify and Cloudflare.
-Follow the **Grimoire** (step by step guide) or run the scripts and let Golem do the work.
+Follow the **Grimoire** (step by step guide) or run the scripts and let Golem-Grimoire do the work.
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04%20LTS-E95420?logo=ubuntu&logoColor=white)
@@ -20,9 +20,9 @@ Follow the **Grimoire** (step by step guide) or run the scripts and let Golem do
 
 ---
 
-## What is Golem?
+## What is Golem-Grimoire?
 
-You have an old laptop in a drawer. Golem helps you turn it into a small cloud server that you can reach from anywhere, deploy apps to with a click, and expose to the internet without opening a single router port.
+You have an old laptop in a drawer. Golem-Grimoire helps you turn it into a small cloud server that you can reach from anywhere, deploy apps to with a click, and expose to the internet without opening a single router port.
 
 This project started from a real setup: a 2018 era laptop (Intel i5 8th gen U series, 16 GB RAM, 512 GB SSD) running Ubuntu Server, Tailscale, Coolify and a Cloudflare Tunnel. Everything here has been written down so you can repeat it in an afternoon.
 
@@ -43,7 +43,7 @@ This project started from a real setup: a 2018 era laptop (Intel i5 8th gen U se
      |  Tailscale (private SSH and admin access)
      v
  +-----------------------------+            Internet
- |  Old laptop (Golem)         |               ^
+ |  Old laptop (Golem-Grimoire)         |               ^
  |  Ubuntu Server              |               |
  |  Docker + Coolify  ---------+--> Cloudflare Tunnel --> yourapp.example.com
  +-----------------------------+
@@ -51,15 +51,15 @@ This project started from a real setup: a 2018 era laptop (Intel i5 8th gen U se
 
 ## Quick start
 
-> Golem is under active development. Until the CLI lands, use the Grimoire or the scripts.
+> Golem-Grimoire is under active development. Until the CLI lands, use the Grimoire or the scripts.
 
 **1. Install Ubuntu Server** on the laptop and finish the first boot. See [Grimoire 01](grimoire/01-ubuntu-server.md).
 
 **2. Clone the repo on the laptop**
 
 ```bash
-git clone https://github.com/Muhammad-waqar-uit/golem.git
-cd golem
+git clone https://github.com/Muhammad-waqar-uit/Golem-Grimoire.git
+cd Golem-Grimoire
 ```
 
 **3. Run the spells in order**
@@ -100,11 +100,11 @@ The full guide lives in [`grimoire/`](grimoire/).
 ## Project structure
 
 ```
-golem/
+Golem-Grimoire/
 ├── assets/            logo and images
 ├── grimoire/          the step by step docs
 ├── scripts/           one script per chapter
-├── golem/             Rust CLI (planned)
+├── Golem-Grimoire/             Rust CLI (planned)
 └── README.md
 ```
 
@@ -115,7 +115,7 @@ golem/
 - [ ] Scripts for every chapter
 - [ ] Backup and restore guide
 - [ ] Monitoring (uptime and resource alerts)
-- [ ] Rust CLI: `golem init`, `golem doctor`, `golem status`
+- [ ] Rust CLI: `Golem-Grimoire init`, `Golem-Grimoire doctor`, `Golem-Grimoire status`
 - [ ] Guide for a spare desktop PC build
 - [ ] Raspberry Pi and mini PC notes
 
